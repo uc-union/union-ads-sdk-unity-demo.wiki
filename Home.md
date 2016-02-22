@@ -1,4 +1,4 @@
-# Union广告SDK开发者接入文档 V2.1.0 (Unity版）
+# Union广告SDK开发者接入文档(Unity版） V2.1.0 
 
 
 修订记录
@@ -334,18 +334,6 @@ public string getCoverUrl()
 ```
 <P>**使用**：获取原生广告的封面大图地址。
 <P>**返回值**：原生广告的封面大图地址。
-
-```
-public String getPrice()
-```
-<P>**使用**：获取价格信息。
-<P>**返回值**：原生广告的价格信息
-
-```
-public Image getCover()
-```
-<P>**使用**：获取原生广告的封面大图.(一个）
-<P>**返回值**：原生广告的封面大图。
 
 ###5.2.9 NativeAdRequestBuilder
 Native广告请求参数Builder，用于组装Native广告请求除了通用参数（pub, testDeviceId)之外的参数,通过AdRequestOption::newNativeBuilder构建。
