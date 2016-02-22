@@ -173,7 +173,7 @@ public static void start()
 <P>**使用**：广告SDK的初始化函数，必须在其他广告API调用之前被调用，推荐在程序初始化的时候被调用。。
 
 ###5.2.2 AdRequest
-AdRequest标识一个广告请求，可以通过AdReques::Builder设置广告请求的参数并构建广告请求。
+AdRequest标识一个广告请求，可以通过AdRequest::Builder设置广告请求的参数并构建广告请求。
 AdRequest.Builder主要接口及参数说明：
 ```
 public static AdRequest build()
