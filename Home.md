@@ -83,12 +83,12 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
 
 ##5.1 API使用说明
 
->注意：必须在所有广告SDK调用之前调用AdSDK.start()以启动和初始化广告SDK，建议放在初始化过程中。   
-   
+>注意：必须在所有广告SDK调用之前调用AdSDK.start()以启动和初始化广告SDK，建议放在初始化过程中。       
 
 ###5.1.1 条幅广告(Banner)
 
->注意：在onLoaded的时候要调用Banner的show方法，否则广告不会展示。      
+>注意：在onLoaded的时候要调用Banner的show方法，否则广告不会展示。         
+
 广告SDK以AndroidView的形式提供条幅广告，以方便应用开发者可以灵活的设置广告的位置和大小。
 条幅广告的使用代码示例如下：
 ```c#
