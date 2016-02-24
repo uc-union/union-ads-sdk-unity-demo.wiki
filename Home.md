@@ -29,8 +29,9 @@
 如下为广告SDK接入开发流程，请严格按照流程接入。
 ![接入流程图](https://github.com/uc-union/union-ads-sdk-demo/wiki/jieru-sequence.png)
 
-#4.环境配置
-注意：AdSdk Library要求Android 11 及以上SDK。    
+#4.环境配置   
+>注意：AdSdk Library要求Android 11 及以上SDK。      
+ 
 目前Union广告SDK支持Facebook, Google和Union三个广告网络，开发者可以选择性的接入其中的一个或多个。
 ##4.1设置Unity工程配置（导入AdSDkUnityPlugin.unitypackage）
 导入时可按照自身接入需求取消对某些库的导入，如果不需要接入某个广告网络，则可以在导入时取消勾选相关的依赖库（接入所有广告网络的开发者可忽略下表）：   
@@ -40,7 +41,8 @@
 导入时取消勾选audiencenetwork-xxx.jar。   
 **Union:**   
 导入时取消勾选unionads-x.x.x.jar。   
-**注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。**    
+>注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。   
+
 ##4.2配置AndroidManifest.xml文件
 
  1. 加入相关权限设置 
@@ -81,11 +83,12 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
 
 ##5.1 API使用说明
 
-**注意：必须在所有广告SDK调用之前调用AdSDK.start()以启动和初始化广告SDK，建议放在初始化过程中。**   
+>注意：必须在所有广告SDK调用之前调用AdSDK.start()以启动和初始化广告SDK，建议放在初始化过程中。   
+   
 
 ###5.1.1 条幅广告(Banner)
 
-**注意：在onLoaded的时候要调用Banner的show方法，否则广告不会展示。**   
+>注意：在onLoaded的时候要调用Banner的show方法，否则广告不会展示。      
 广告SDK以AndroidView的形式提供条幅广告，以方便应用开发者可以灵活的设置广告的位置和大小。
 条幅广告的使用代码示例如下：
 ```c#
@@ -111,7 +114,8 @@ banner.load(adRequest);
 ###5.1.2 插屏广告(Interstitial)
 广告SDK以弹出对话框获或全屏UI的形式提供插屏广告。
 插屏广告的使用代码示例如下：   
-**注意：在onAdLoaded的时候要调用广告InterstitialAd的show方法，否则广告不会展示。**    
+>注意：在onAdLoaded的时候要调用广告InterstitialAd的show方法，否则广告不会展示。   
+    
 ```c#
 class SampleAdListener: AdListener
 {
