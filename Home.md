@@ -32,32 +32,31 @@
 #4.环境配置   
 >注意：AdSdk Library要求Android 11 及以上SDK。      
  
+##4.1下载SDK及Demo相关物料。
+Union Ads Unity SDK所有已发布版本相关的所有物料都存储在[https://github.com/uc-union/union-ads-sdk-unity-demo/releases](https://github.com/uc-union/union-ads-sdk-unity-demo/releases "release发布页")，请下载最新版本。    
+相关物料主要有两个unitypackage文件：    
+AdSDKUnityPlugin.unitypackage包含了SDK相关物料。   
+AdSDKUnityDemo.unitypackage则包含了Demo相关的物料。    
+
+##4.2 导入物料及工程配置
 目前Union广告SDK支持Facebook, Google和Union三个广告网络，开发者可以选择性的接入其中的一个或多个。
-##4.1设置Unity工程配置（导入AdSDkUnityPlugin.unitypackage）
-导入时可按照自身接入需求取消对某些库的导入，如果不需要接入某个广告网络，则可以在导入时取消勾选相关的依赖库（接入所有广告网络的开发者可忽略下表）：   
-**Google:**      
-导入时取消勾选所有以play-services开头的所有aar文件。   
-**Facebook:**   
-导入时取消勾选audiencenetwork-xxx.jar。   
-**Union:**   
-导入时取消勾选unionads-x.x.x.jar。   
->注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。   
+导入物料时可按照自身接入需求取消对某些库的导入，如果不需要接入某个广告网络，则可以在导入时取消勾选相关物料。
 
-##4.2配置AndroidManifest.xml文件
-
- 1. 加入相关权限设置 
+###4.2.1 Union Ad接入     
+1. 导入物料     
+如果不需要接入，导入时取消勾选unionads-x.x.x.jar。        
+2. AndroidManifest.xml加入相关权限设置     
 ```xml
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 ```
- 2. 在application节点中加入google ad和facebook
-    ad相关的meta-data和Activity信息。
-接入不同广告网络需要执行的操作如下：   
-
-**Google:**   
-在<Application>标签中加入以下子标签：
+###4.2.2 Google Ad接入
+1. 导入物料     
+如果不需要接入，在导入时取消勾选所有以play-services开头的所有aar文件。       
+2. AndroidManifest.xml相关配置     
+在Application标签中加入以下子标签：     
 ```xml
 <meta-data
   android:name="com.google.android.gms.version"
@@ -68,17 +67,17 @@
 screenLayout|uiMode|screenSize|smallestScreenSize"
   android:theme="@android:style/Theme.Translucent" />
 ```
-
-**Facebook:**   
-在<application>标签中加入以下子标签：
+###4.2.3 Facebook Ad接入
+1. 导入物料    
+如果不需要接入，在导入时取消勾选audiencenetwork-xxx.jar。     
+>注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，在使用时，请不要下载其他版本替换。       
+2. AndroidManifest.xml相关配置    
+在Application标签中加入以下子标签：
 ```xml
 <activity
   android:name="com.facebook.ads.InterstitialAdActivity"
   android:configChanges="keyboardHidden|orientation|screenSize" />
 ```
-
-**Union:**   
-无
 #5. API接口说明
 
 ##5.1 API使用说明
