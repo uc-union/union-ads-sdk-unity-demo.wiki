@@ -9,6 +9,7 @@ AdSDKUnityPlugin.unitypackage includes related materials for SDK and Demo.
 ## 1.2 Import materials and project configuration
 
 Currently, Union Ad SDK supports three ad networks, Facebook, Google and Union. Developers can choose to integrate with one or more of them. 
+
 When importing materials, developers can choose not to import some libraries based on their own needs. Unselect relevant materials when importing, if you don't need to integrate with a certain ad network. 
 
 ### 1.2.1 Union Ad Integration
@@ -35,13 +36,13 @@ Select all aar files beginning with play-services when importing.
 
 ## 2.1 How to use API
 
->Noted：the AdSDK.start() must be called before all ad SDK were called to start and initialized the ad SDK, which is recommended to be placed in the initialization process.        
+>Noted：the AdSDK.start() must be called before any other APIs were called to start and initialized the ad SDK, which is recommended to be placed in the initialization process.        
 
 ###2.1.1 Banner
 
 >Note: use AdView.show for onAdLoaded, otherwise ads cannot be displayed.         
 
-Banner ad is provided to dvelopers in the form of Android View. Developers only need to set the display zone for the ads. 
+Banner ad is provided to dvelopers in the form of Android View. Developers only need to set the display area for the ads. 
 
 Examples for banner ad codes are listed below,
 
@@ -68,7 +69,7 @@ banner.load(adRequest);
 
 ### 2.1.2 Interstitial
 
-Interstitial ad is displayed in the form of an inserted UI (half screen dialog box or full-screen UI). 
+Interstitial ad is displayed in the form of an inserted UI (half screen dialog or full-screen UI). 
 
 Examples for interstitial codes are listed below,
 
@@ -95,8 +96,10 @@ interstitial.load(adRequest);
 ```
 ### 2.1.3 Native Ad
 Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads. It should be noted that, because the SDK needs to deal with some events related to the ads internally, developers should associate the final View of the ads to the native ads via setRelateView.
-When Native ads send out requests containing specific size for the ads (the size of the image on the cover), the SDK would find the most suitable size of the ads to return to the developers.   
-Noted: Use NativeAd Show when it is onLoaded, or the Native ads would not show. 
+
+When Native ads send out requests containing specific size for the ads (the size of the cover image), the SDK would find the most suitable size of the ads to return to the developers.   
+
+Noted: Invoke NativeAd.Show under it is onLoaded callback, or the Native ads would not show. 
 Examples of native ad codes are as follows:
 ```c#
 class SampleAdListener: AdListener
@@ -126,4 +129,4 @@ AdRequest adRequest = new AdRequest.Builder()//
     .build();
 nativeAd.load(adRequest);
 ```
-Refer to Demo for details.[Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs)。
+More details please refer to [Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs).
