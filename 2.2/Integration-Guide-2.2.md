@@ -1,36 +1,37 @@
-# Union广告SDK开发者接入文档(Unity版） 
+# Union Ad SDK Integration Guide for Developers (Unity version） 
 
 *** 
 
-## 1.1下载SDK及Demo相关物料。
-Union Ads Unity SDK所有已发布版本相关的所有物料都存储在[https://github.com/uc-union/union-ads-sdk-unity-demo/releases](https://github.com/uc-union/union-ads-sdk-unity-demo/releases "release发布页")，请下载最新版本。    
-AdSDKUnityPlugin.unitypackage包含了SDK及Demo相关物料。   
+## 1.1 Download related materials for SDK and Demo
+All related materials for all published versions of Union Ads Unity SDK are stored in [https://github.com/uc-union/union-ads-sdk-unity-demo/releases](https://github.com/uc-union/union-ads-sdk-unity-demo/releases "release page"), please download the latest version.     
+AdSDKUnityPlugin.unitypackage includes related materials for SDK and Demo.   
 
-## 1.2 导入物料及工程配置
-目前Union广告SDK支持Facebook, Google和Union三个广告网络，开发者可以选择性的接入其中的一个或多个。
-导入物料时可按照自身接入需求取消对某些库的导入，如果不需要接入某个广告网络，则可以在导入时取消勾选相关物料。
+## 1.2 Import materials and project configuration
 
-### 1.2.1 Union Ad接入     
+Currently, Union Ad SDK supports three ad networks, Facebook, Google and Union. Developers can choose to integrate with one or more of them. 
+When importing materials, developers can choose not to import some libraries based on their own needs. Unselect relevant materials when importing, if you don't need to integrate with a certain ad network. 
+
+### 1.2.1 Union Ad Integration
   
-导入时勾选unionads-x.x.x.jar。    
+Select unionads-x.x.x.jar when importing. 
     
-### 1.2.2 Google Ad接入    
+### 1.2.2 Google Ad Integration
    
-导入时勾选所有以play-services开头的所有aar文件。     
+Select all aar files beginning with play-services when importing.    
       
-### 1.2.3 Facebook Ad接入    
+### 1.2.3 Facebook Ad Integration    
  
-1. 导入时勾选audiencenetwork-xxx.jar。           
-2. 在Application标签中加入以下子标签：    
+1. Select audiencenetwork-xxx.jar when importing.          
+2. Add the following sub-tags to the Application tag. 
 ```xml
 <activity
   android:name="com.facebook.ads.InterstitialAdActivity"
   android:configChanges="keyboardHidden|orientation|screenSize" />
 ```
 
-# 2. 广告API接入说明
+# 2. Ad API integration instructions
 
-**详细的API说明详见 [[API说明-2.2]]**
+**For detailed API instructions, please go to  [[API instructions-2.2]]**
 
 ## 2.1 How to use API
 
