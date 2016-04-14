@@ -1,199 +1,203 @@
-### API说明 
+### API Introduction 
  
 ***
 
-## API相关接口类及参数说明
+## Relevant Interfaces & Parameters for API
 ### AdSDK
 
-AdSDK是广告SDK的初始化控制类，主要用于对SDK的初始化。
+AdSdk is the initialization control class of ad SDK, which is mainly used for the initialization of SDK.
 
-主要接口及参数说明：
+Main interface and parameter description
 ```c#
 public static void start()
 ```
 
-**使用**：广告SDK的初始化函数，必须在其他广告API调用之前被调用，推荐在程序初始化的时候被调用。    
+**Instruction**：The initialization function of the ad SDK must be called before other ad API calls, and it is recommended to be called when the program is initialized.    
 
 ### AdRequest
-AdRequest标识一个广告请求，可以通过`AdRequest::Builder`设置广告请求的参数并构建广告请求。
-`AdRequest.Builder`主要接口及参数说明：
+AdRequest identifies an ad request，which can use AdReques::Builder to set the parameter of the AdRequest and build the ad request.
+Main interface and parameter description：
 ```c#
 public static AdRequest build()
 ```
-**使用**：构建AdRequest对象。   
-**返回值**：返回一个全新构建的AdRequest对象。   
+**Instruction**：Build AdRequest Object.   
+**Returned value**：Will return a newly constructed AdRequest object.   
 
 ```c#
 public Builder pub(String pub)
 ```
-**使用**：设置广告请求的pub.   
-**参数**：   
-`pub`： 广告请求的pub。   
-**返回值**：AdRequest::Builder实例对象。    
+**Instruction**：Set the pub for ad request 
+**Parameter**：   
+`pub`： Pub use for ad request. 
+**Returned value**：AdRequest::Builder object    
 
 
 ```c#
 public Builder testDeviceId(string testDeviceId)
 ```
-**使用**：设置测试用的deviceId.   
-**参数**：   
-`testDeviceId`： 通常是第三方广告SDK（facebook等）的测试请求参数，一般SDK会从Logcat输出相关testDeviceId的提示信息。   
-**返回值**：AdRequest::Builder实例对象。   
+**Instruction**：Set deviceId for test .  
+**Parameter**：   
+`testDeviceId`： deviceId for the test   
+**Returned value**：AdRequest::Builder object    
 
 ```c#
 public Builder withParams(Params param)
 ```
-**使用**：设置广告请求的附加请求参数。该参数由额外的Param builder构建，比如`NativeAdRequestParamBuilder`.   
-**参数**：   
-`param`： 要请求的广告所需的附加参数。   
-**返回值**：`AdRequest::Builder`实例对象。   
+**Instruction**：Set the Ad request additional request parameters. This parameter is built by an extra Param builder, such as NativeAdRequestParamBuilder    
+**Parameter**：   
+`param`： Additional parameters   
+**Returned value**：`AdRequest::Builder`object   
 ### Ad
-标识一个广告，可以通过一个AdRequest加载广告内容。虽然在使用中我们会使用它的子类Banner(条幅广告), Interstitial(插屏广告）, NativeAd（原生广告）， 但对外可见的接口只是Ad中的接口，所以这里只介绍Ad中的接口。
+To identify an ad, you can load ad content via AdRequest. We usually use its sub-category, AdView (Banner), InterstitialAdial, NativeAd. 
 
-主要接口及参数说明：
+Main interface and parameter description:
 ```c#
 void setListener(AdListener adListener)
 ```
-**使用**：设置广告事件监听器，用来监听广告加载的状态，广告是否被点击或打开等。   
-**参数**：    
-`adListener`： 广告加载监听器。    
+**Instruction**：Set ad event listener to listen in to the ad loading status, whether ads are clicked or opened.
+**Parameter**：    
+`adListener`： Ad loading listener  
 
 ```c#
 void load(AdRequest adRequest)
 ```
-**使用**：开始加载广告。    
-**参数**：    
-`adRequest`： 广告请求对象，包含着广告请求的参数    
+**Instruction**：Start to load ad    
+**Parameter**：    
+`adRequest`： Ad request object, including ad request parameters 
 
 ```c#
 void stopLoading()
 ```
-**使用**：停止广告加载。   
+**Instruction**：Stop ad loading   
 
 ```c#
 void show()
 ```
-**使用**：显示广告，一般需要在广告加载成功之后调用。    
+**Instruction**：Show ads, need to use after ad is successfully loaded.   
 
 ### AdListener
-广告事件监听器，监听广告加载的过程和结果，比如广告加载是否成功，广告是否被点击等。
+Advertising event listener, to monitor the process and result of the loading advertisement, such as if the ads have been clicked or opened. 
 
-主要接口及参数说明：
+Main interface and parameter description:
 ```c#
 void onLoaded(Ad ad)
 ```
-**使用**：广告被成功加载。   
-**参数**：    
-`ad`： 被成功加载的广告对象。    
+**Instruction**：Ad loaded successfully.  
+**Parameter**：    
+`ad`： Ad object loaded successfully.
 
 ```c#
 void onClosed(Ad ad)
 ```
-**使用**：广告被关闭。   
-**参数**：    
-`ad`： 被关闭的广告。     
+**Instruction**：Ad has been turned off   
+**Parameter**：    
+`ad`：Ad objects which has been turned off   
 
 ```c#
 void onOpened(Ad ad)
 ```
-**使用**：广告被打开。   
-**参数**：   
-`ad`： 被打开的广告。    
+**Instruction**：Advertising is opened
+**Parameter**：   
+`ad`： Advertising is opened   
 
 ```c#
 void onClicked(Ad ad)
 ```
-**使用**：广告被点击。   
-**参数**：    
-`ad`： 被点击的广告。    
+**Instruction**：Advertising is clicked.  
+**Parameter**：    
+`ad`： Advertising is clicked.
 
 ```c#
 void onError(Ad ad, AdError error)
 ```
-**使用**：广告加载出错。    
-**参数**：    
-`ad`： 广告加载出错的广告    
-`error`： 广告出错信息     
+**Instruction**：Advertising loading errors.    
+**Parameter**：    
+`ad`： Advertising loading errors.   
+`error`： Advertising error message   
 ### AdError
-广告出错的错误信息。包括错误码和详细的错误信息。
-主要错误码如下：
+Advertising error messages includes error code and detailed error information. 
+Main error code are as follows：
 
-|错误码|对应值|含义|
+|Error Code |Corresponding|Meaning|
 |---|---|---|
-|ERROR_CODE_NETWORK_ERROR|1000|网络错误|
-|ERROR_CODE_NO_FILL|1001|没有匹配的广告|
-|ERROR_CODE_INTERNAL_ERROR|1002|内部错误|
-|ERROR_CODE_SERVER_ERROR|1003|服务器错误|
-|ERROR_CODE_REMOTE_CLOSED|1004|远端被关闭|
+|ERROR_CODE_NETWORK_ERROR|1000|Network errors|
+|ERROR_CODE_NO_FILL|1001|There is no matching ads|
+|ERROR_CODE_INTERNAL_ERROR|1002|Internal Error|
+|ERROR_CODE_SERVER_ERROR|1003|Server Error|
+|ERROR_CODE_REMOTE_CLOSED|1004|The remote is closed|
 ### Banner
-条幅广告。
-主要接口及参数说明（其他接口见.3)：
+Banner Ads
+
+Main interface and parameter description:（Other interfaces are in 5.2.3)：
 ```c#
 public void setShowRect(Rect rect)
 ```
-**使用**：设置banner的显示区域，   
-**参数**：    
-`rect`： banner的显示区域，坐标以像素为单位。     
+**Instruction**：Set the display area of the banner   
+**Parameter**：    
+`rect`： Banner display area, coordinates in pixels.    
 
 ```c#
 void show()
 ```
-**使用**：显示广告，在广告加载成功之后调用。    
+**Instruction**：Display ads, use after the ad is successfully loaded.     
 
 ### InterstitialAd
-插屏广告。
+Interstitial Ads
 
-主要接口及参数说明（其他接口见.3)：
+Main interface and parameter description:(Other interfaces are in 5.2.3):
 ```c#
 void show()
 ```
-**使用**：显示广告，在广告加载成功之后调用。    
+**Instruction**：Display ads, use after the ad is successfully loaded.     
 
 ### NativeAd
-原生广告。原生广告成功获取之后会返回给用户，主要包括四个部分：标题，广告详细描述，图标地址和封面大图地址。用户在广告成功加载之后可以通过以下接口获取相关信息。
+Native advertisements. Native advertising when successfully required, will be returned to the developers, mainly
+Includes four parts: Title, Detail description, Ad icon URL and cover picture URL. After the advertisement has been successfully loaded, developers can get the relevant information through the following interfaces:
 
-主要接口及参数说明：（其他接口见.3)：
+ 
+Main interface and parameter description:
+(Other interfaces are in 5.2.3):
 ```c#
 public string getTitle()
 ```
-**使用**：获取原生广告的标题。      
-**返回值**：原生广告的标题。      
+**Instruction**：Get the title of the Native ads   
+**Returned value**：Return the title of the Native ads     
 
 ```c#
 public string getDescription()
 ```
-**使用**：获取原生广告的广告详细描述信息。     
-**返回值**：原生广告的广告详细描述信息。      
+**Instruction**：Get the detailed description of the Native ads   
+**Returned value**：Returned the detailed description of the Native ads     
 
 ```c#
 public string getIconUrl()
 ```
-**使用**：获取原生广告图标地址。      
-**返回值**：原生广告图标地址。      
+**Instruction**：Get Icon URL of the Native ads     
+**Returned value**：Returned Icon URL of the Native ads     
 
 ```c#
 public string getCoverUrl()
 ```
-**使用**：获取原生广告的封面大图地址。     
-**返回值**：原生广告的封面大图地址。     
+**Instruction**：Get Cover URL of the Native ads      
+**Returned value**：Returned Icon URL of the Native ads   
 
 ### NativeAdRequestBuilder
-Native广告请求参数Builder，用于组装Native广告请求除了通用参数（pub, testDeviceId)之外的参数,通过AdRequestOption::newNativeBuilder构建。
+Native ads request parameter Builder is used to assemble Native ads parameters, exclude commom parameter (pub, testDeviceId), which is built through AdRequestOption::newNativeBuilder.
 
-主要接口及参数说明：
+Main interface and parameter description:
 
 ```c#
 public NativeAdRequestParamBuilder requestExtraResource(bool switcher)
 ```
-**使用**：只用于原生广告， 设置是否需要请求大图资源，对于自定义的广告位，如果小图标和文字足够，则没有必要浪费资源去请求大图资源，则可设置此标志位为false, 默认为true.    
-**参数**：    
-`switcher`:是否请求大图资源。
+**Instruction**：Only use for Native ads when large pic resources are needed. If the little icon and text are enough, there is no need to request for large pic resources, and the zone bit can be set as “false”, default as true.    
+**Parameter**：    
+`switcher`:Whether to request the large image resources
 
 ```c#
 public NativeAdRequestParamBuilder requestCoverImageSize(int width, int height)
 ```
-**使用**：只用设置请求封面大图的最佳尺寸。    
-**参数**：    
-`width`:宽度,像素为单位。    
-`height`:高度,像素为单位。    
+**Instruction**：Only use for the best size of the cover picture.    
+**Parameter**：    
+`width`:Width, Pixels    
+`height`:Height, Pixels    
 
