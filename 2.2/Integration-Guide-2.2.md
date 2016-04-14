@@ -32,17 +32,17 @@ AdSDKUnityPlugin.unitypackage包含了SDK及Demo相关物料。
 
 **详细的API说明详见 [[API说明-2.2]]**
 
-## 2.1 初始化SDK
+## 2.1 How to use API
 
->注意：必须在所有广告SDK调用之前调用`AdSDK.start()`以启动和初始化广告SDK，建议放在初始化过程中。       
+>Noted：the AdSDK.start() must be called before all ad SDK were called to start and initialized the ad SDK, which is recommended to be placed in the initialization process.        
 
-###2.1.1 条幅广告(Banner)
+###2.1.1 Banner
 
->注意：在onLoaded的时候要调用Banner的show方法，否则广告不会展示。         
+>Note: use AdView.show for onAdLoaded, otherwise ads cannot be displayed.         
 
-条幅广告是以Android的`View`的形式提供,以方便应用开发者可以灵活的设置广告的位置和大小。
+Banner ad is provided to dvelopers in the form of Android View. Developers only need to set the display zone for the ads. 
 
-条幅广告的使用代码示例如下：
+Examples for banner ad codes are listed below,
 
 ```c#
 class SampleAdListener: AdListener
@@ -65,13 +65,13 @@ AdRequest adRequest= new AdRequest.Builder()//
 banner.load(adRequest);
 ```
 
-### 2.1.2 插屏广告(Interstitial)
+### 2.1.2 Interstitial
 
-广告SDK以弹出对话框或全屏UI的形式提供插屏广告。
+Interstitial ad is displayed in the form of an inserted UI (half screen dialog box or full-screen UI). 
 
-插屏广告的使用代码示例如下： 
+Examples for interstitial codes are listed below,
 
->注意：在onAdLoaded的时候要调用广告InterstitialAd的show方法，否则广告不会展示。   
+>Note: use InterstitialAd.show for onAdLoaded, otherwise ads cannot be displayed.   
     
 ```c#
 class SampleAdListener: AdListener
@@ -92,10 +92,11 @@ AdRequest adRequest= new AdRequest.Builder()//
     .build();
 interstitial.load(adRequest);
 ```
-### 2.1.3 原生广告(Native Ad)
-原生广告是广告SDK提供的可定制性最强的广告，广告SDK只将广告相关的资源返回给应用开发者，由应用开发者自定义其位置，大小和排版。需要注意的是，由于广告SDK内部需要处理一些广告相关的事件，需要应用开发者 将最终展现广告的View与原生广告关联起来。    
-原生广告在发起请求的时候如果指定广告的大小（广告封面大图的大小），广告SDK会找出与该尺寸最匹配的广告返回。   
-原生广告的使用代码示例如下：   
+### 2.1.3 Native Ad
+Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads. It should be noted that, because the SDK needs to deal with some events related to the ads internally, developers should associate the final View of the ads to the native ads via setRelateView.
+When Native ads send out requests containing specific size for the ads (the size of the image on the cover), the SDK would find the most suitable size of the ads to return to the developers.   
+Noted: Use NativeAd Show when it is onLoaded, or the Native ads would not show. 
+Examples of native ad codes are as follows:
 ```c#
 class SampleAdListener: AdListener
 {
@@ -124,4 +125,4 @@ AdRequest adRequest = new AdRequest.Builder()//
     .build();
 nativeAd.load(adRequest);
 ```
-详细实现可参考[Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs)。
+Refer to Demo for details.[Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs)。
