@@ -3,7 +3,7 @@
 *** 
 
 ## 1.1 Download related materials for SDK and Demo
-All related materials for all published versions of Union Ads Unity SDK are stored in [https://github.com/uc-union/union-ads-sdk-unity-demo/releases](https://github.com/uc-union/union-ads-sdk-unity-demo/releases "release page"), please download the latest version.     
+All related materials for all published versions of Union Ads Unity SDK are stored in [Released versions](https://github.com/uc-union/union-ads-sdk-unity-demo/releases "release page"), please download the latest version.     
 AdSDKUnityPlugin.unitypackage includes related materials for SDK and Demo.   
 
 ## 1.2 Import materials and project configuration
