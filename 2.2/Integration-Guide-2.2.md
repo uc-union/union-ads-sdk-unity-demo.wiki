@@ -66,7 +66,7 @@ AdRequest adRequest= new AdRequest.Builder()//
     .build();
 banner.load(adRequest);
 ```
-
+More detail sample code, please refer to [Banner Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L39]
 ### 2.1.2 Interstitial
 
 Interstitial ad is displayed in the form of an inserted UI (half screen dialog or full-screen UI). 
@@ -94,6 +94,7 @@ AdRequest adRequest= new AdRequest.Builder()//
     .build();
 interstitial.load(adRequest);
 ```
+More detail sample code, please refer to [Interstitial Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L54]
 ### 2.1.3 Native Ad
 Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads. It should be noted that, because the SDK needs to deal with some events related to the ads internally, developers should associate the final View of the ads to the native ads via setRelateView.
 
@@ -129,4 +130,4 @@ AdRequest adRequest = new AdRequest.Builder()//
     .build();
 nativeAd.load(adRequest);
 ```
-More details please refer to [Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs).
+More detail sample code, please refer to [Native Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L72]
