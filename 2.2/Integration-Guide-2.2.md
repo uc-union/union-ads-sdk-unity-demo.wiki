@@ -32,7 +32,7 @@ Select all aar files beginning with play-services when importing.
 
 # 2. Ad API integration instructions
 
-**For detailed API instructions, please go to  [[API instructions-2.2]]**
+**For detailed API instructions, please go to  [[API Reference-2.2]]**
 
 ## 2.1 How to use API
 
