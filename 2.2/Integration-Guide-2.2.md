@@ -130,4 +130,4 @@ AdRequest adRequest = new AdRequest.Builder()//
     .build();
 nativeAd.load(adRequest);
 ```
-More detail sample code, please refer to [Native Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L72]
+More detail sample code, please refer to [Native Demo](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L72)
