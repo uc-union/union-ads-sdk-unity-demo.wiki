@@ -16,8 +16,8 @@ Union广告SDK在使用任何广告功能前必须初始化，否则会引发程
 
 - 查看 [[原生广告]] 以了解原生广告的接入
 
-- 查看 [[常见问题]] 以了解接入过程中常见问题的解决方法
+- 查看 [常见问题](https://github.com/uc-union/union-ads-sdk-demo/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98) 以了解接入过程中常见问题的解决方法
 
 - 查看 [[API说明]] 以了解详细的API说明
 
-[app-init]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/java/com/ucweb/union/ads/sample/UnionAdsSdkSampleApp.java
+[app-init]:https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L27
