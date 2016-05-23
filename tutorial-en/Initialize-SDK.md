@@ -4,7 +4,7 @@ Union Ad SDK **MUST be initialzed** correctly, or it may cause **unexpected cras
 
 Example codes are listed below, for a complete example please refer to **[SDK init][init-demo]**
 
-```AdsSdk.start()```
+`AdsSdk.start()`
 
 > Note: This method must be called before any other APIs be called.
 
