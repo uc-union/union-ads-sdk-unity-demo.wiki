@@ -43,4 +43,4 @@ Once you run the [demo project][demo-project-link] and show the banner ad, you s
 
 
 [banner-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L39
-[demo-project-link]: https://github.com/uc-union/union-ads-sdk-demo
+[demo-project-link]: https://github.com/uc-union/union-ads-sdk-unity-demo
