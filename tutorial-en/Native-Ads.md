@@ -52,7 +52,7 @@ ImageFilter.filter(List<Image> images, int width, int height)
 
 Once you run the [demo project][demo-project-link] and show the native ad, you should see something like this:
 
-![native-ads-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/native-ads-example.png)
+![native-ads-example](https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-unity-demo/res/un.png)
 
 
 [native-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L72
