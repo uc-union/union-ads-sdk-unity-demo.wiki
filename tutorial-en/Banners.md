@@ -2,33 +2,29 @@
 
 > Note: Be sure that SDK is **initialzed** correctly, see [[Initialize SDK]].
 
-Banner ad is provided to dvelopers in the form of Android `View`. Developers can set its placement and size with great flexibility.
+Banner ad is displayed in the form of rectange image. Developers can set its placement and size with great flexibility.
 
 Example codes are listed below, for a complete example please refer to **[Banner Demo][banner-demo]**
 
-```java
-final BannerAdView adView = new BannerAdView(MainActivity.this);
-adView.setAdListener(new AdListener() {
-    @Override
-    public void onAdLoaded(UnionAd ad) {
-    }
-    @Override
-    public void onAdClosed(UnionAd ad) {
-    }
-    @Override
-    public void onAdShowed(UnionAd ad) {
-    }
-    @Override
-    public void onAdClicked(UnionAd ad) {
-    }
-    @Override
-    public void onAdError(UnionAd ad, AdError adError) {
-    }
-});
-AdRequest adRequest = AdRequest.newBuilder()
-        .pub("ssr@debugbanner")
-        .build();
-adView.loadAd(adRequest);
+```c#
+class SampleAdListener: AdListener
+{
+    private Banner mAd;
+    public SampleAdListener(Banner ad) {  mAd = ad; }
+    public virtual void onClicked(Ad ad) { }
+    public virtual void onClosed(Ad ad) { }
+    public virtual void onError(Ad ad, AdError error) { }
+    public virtual void onLoaded(Ad ad) { mAd.show();  }
+    public virtual void onOpened(Ad ad) { }
+}
+
+Banner banner = new Banner();
+banner.setShowRect(new Rect(200, 0, 400, 100));
+banner.setListener(new SampleAdListener(banner) );
+AdRequest adRequest= new AdRequest.Builder()//
+    .pub("ssr@debugbanner")//
+    .build();
+banner.load(adRequest);
 ```
 
 > NOTE:
