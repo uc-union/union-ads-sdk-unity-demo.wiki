@@ -37,7 +37,7 @@ interstitial.load(adRequest);
 
 Once you run the [demo project][demo-project-link] and show the interstitial ad, you should see something like this:
 
-![interstitial-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/interstitial-example.png)
+![interstitial-example](https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-unity-demo/res/ui.png)
 
 
 [interstitial-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L54
