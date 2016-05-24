@@ -39,7 +39,7 @@ adView.loadAd(adRequest);
 
 Once you run the [demo project][demo-project-link] and show the banner ad, you should see something like this:
 
-![banner-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/banner-example.png)
+![banner-example](https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-unity-demo/res/ub.png)
 
 
 [banner-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L39
