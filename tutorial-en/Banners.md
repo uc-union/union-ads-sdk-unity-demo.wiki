@@ -28,9 +28,9 @@ banner.load(adRequest);
 ```
 
 > NOTE:
-
-> 1. **ssr@debugbanner** is a test id, **be sure that use the one which developer applied for in product code**.
-> 2. The demo code shows how to display a banner ad at the top of an UI page, if you need to display a banner at bottom of
+> 1. Call Banner.show() when loaded, or the banner will not show.
+> 2. **ssr@debugbanner** is a test id, **be sure that use the one which developer applied for in product code**.
+> 3. The demo code shows how to display a banner ad at the top of an UI page, if you need to display a banner at bottom of
 your UI page, see the [Bottom Banner Demo Code](https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L68). The default banner size is 320X50, and you should take dpi factor into consideration.
 
 ## DEMO
