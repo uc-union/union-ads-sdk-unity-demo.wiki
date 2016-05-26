@@ -136,6 +136,13 @@ public void setShowRect(Rect rect)
 `rect`： banner的显示区域，坐标以像素为单位。     
 
 ```c#
+public void setShowPos(int x, int y)
+```
+**使用**：设置banner的显示区域的起点坐标，区域的宽度和高度由banner本身的大小决定。   
+**参数**：    
+`x`： banner的显示区域的左上角x坐标，坐标以像素为单位。   
+`y`： banner的显示区域的左上角y坐标，坐标以像素为单位。
+```c#
 void show()
 ```
 **使用**：显示广告，在广告加载成功之后调用。    
