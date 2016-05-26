@@ -137,6 +137,14 @@ public void setShowRect(Rect rect)
 `rect`： Banner display area, coordinates in pixels.    
 
 ```c#
+public void setShowPos(int x, int y)
+```
+**Instruction**：Set the start point of display area of the banner   
+**Parameter**：    
+`x`： X coordinate on the upper left corner of the display area for banner ads, measured in pixels.   
+    
+`y`： Y coordinate on the upper left corner of the display area for banner ads, measured in pixels.   
+```c#
 void show()
 ```
 **Instruction**：Display ads, use after the ad is successfully loaded.     
