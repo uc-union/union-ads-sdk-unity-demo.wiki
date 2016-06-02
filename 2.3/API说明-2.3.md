@@ -68,7 +68,7 @@ void load(AdRequest adRequest)
 ```c#
 void stopLoading()
 ```
-**使用**：停止广告加载。   
+**使用**：停止广告加载。已废弃，用户不应当再使用，后续版本将会被移除。   
 
 ```c#
 void show()
