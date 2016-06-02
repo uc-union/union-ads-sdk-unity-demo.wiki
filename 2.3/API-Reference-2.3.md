@@ -68,7 +68,7 @@ void load(AdRequest adRequest)
 ```c#
 void stopLoading()
 ```
-**Instruction**：Stop ad loading, it's deprecated not, developer should not use this API any more.
+**Instruction**：Stop ad loading, it's deprecated now, developer should not use this API any more.
 
 ```c#
 void show()
