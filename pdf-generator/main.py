@@ -132,7 +132,9 @@ def MergeAllMdFiles(config):
   #--wrap && --columns: not to break line, no use
   #--highlight-style: code block render style
   #cmd = 'pandoc -f markdown+hard_line_breaks -o %s --latex-engine=xelatex  --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=10pt ' % (config['output_file'])
-  cmd = 'pandoc -o %s --latex-engine=xelatex  --reference-links --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=8pt --template=%s' % (AdjustPath(config['output_file']), AdjustPath('template.tex'))
+  # -V links-as-notes: convert links into notes
+  # --reference-links
+  cmd = 'pandoc -o %s --latex-engine=xelatex  --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V toccolor=blue  -V mainfont="WenQuanYi Micro Hei" -V fontsize=8pt --template=%s' % (AdjustPath(config['output_file']), AdjustPath('template.tex'))
 
   cmd = cmd + ' ' + merged_file_path
   print '    command:' + cmd
