@@ -6,7 +6,7 @@ Interstitial ad is displayed in the form of an inserted UI (half screen dialog b
 
 Example codes are listed below, for a complete example please refer to **[interstitial-demo][interstitial-demo]**
 
-```c#
+```cs
 class SampleAdListener: AdListener
 {
     protected Interstitial mAd;
@@ -40,5 +40,5 @@ Once you run the [demo project][demo-project-link] and show the interstitial ad,
 ![interstitial-example](https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-unity-demo/res/ui.png)
 
 
-[interstitial-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L54
+[interstitial-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L82
 [demo-project-link]: https://github.com/uc-union/union-ads-sdk-unity-demo

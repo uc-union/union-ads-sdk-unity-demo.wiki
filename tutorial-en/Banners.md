@@ -6,7 +6,7 @@ Banner ad is displayed in the form of rectange image. Developers can set its pla
 
 Example codes are listed below, for a complete example please refer to **[Banner Demo][banner-demo]**
 
-```c#
+```cs
 class SampleAdListener: AdListener
 {
     private Banner mAd;

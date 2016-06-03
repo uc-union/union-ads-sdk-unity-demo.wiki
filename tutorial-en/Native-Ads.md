@@ -6,7 +6,7 @@ Native ads are the type of ads Ad SDK can offer, where developers enjoy the grea
 
 Example codes are listed below, for a complete example please refer to **[native-demo][native-demo]**
 
-```c#
+```cs
 class SampleAdListener: AdListener
 {
     protected NativeAd mAd;
@@ -40,10 +40,10 @@ nativeAd.load(adRequest);
 
 Developer can get all the cover images by `getCovers()` method in `NativeAd` instance by default. And developer should pick up a appropriate one according to demands.
 
-The SDK provide a helper class `ImageFilter` to help developer to simplify filtering images by passing the expected width & height (dp).
+The SDK provide a helper method `getFilteredCover` to help developer to simplify filtering images by passing the expected width & height (dp).
 
-```java
-ImageFilter.filter(List<Image> images, int width, int height)
+```cs
+public CoverImage getFilteredCover(int width, int height)
 ```
 
 > `ImageFiler` may return `null` if can not find a matched image approached to expected width & height.
@@ -55,5 +55,5 @@ Once you run the [demo project][demo-project-link] and show the native ad, you s
 ![native-ads-example](https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-unity-demo/res/un.png)
 
 
-[native-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L72
+[native-demo]: https://github.com/uc-union/union-ads-sdk-unity-demo/blob/master/Assets/Mediation-SDK/Demo/Demo.cs#L100
 [demo-project-link]: https://github.com/uc-union/union-ads-sdk-unity-demo
