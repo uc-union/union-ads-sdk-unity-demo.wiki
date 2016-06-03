@@ -68,7 +68,11 @@ void load(AdRequest adRequest)
 ```c#
 void stopLoading()
 ```
+<<<<<<< Updated upstream
 **Instruction**：Stop ad loading, it's deprecated now, developer should not use this API any more.
+=======
+**Instruction**：Stop ad loading. **Deprecated**, will be removed in the future version.   
+>>>>>>> Stashed changes
 
 ```c#
 void show()
@@ -164,7 +168,6 @@ Includes four parts: Title, Detail description, Ad icon URL and cover picture UR
 
  
 Main interface and parameter description:
-(Other interfaces are in 5.2.3):
 ```c#
 public string getTitle()
 ```
