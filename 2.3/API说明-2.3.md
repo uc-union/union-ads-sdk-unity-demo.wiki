@@ -8,7 +8,7 @@
 AdSDK是广告SDK的初始化控制类，主要用于对SDK的初始化。
 
 主要接口及参数说明：
-```c#
+```cs
 public static void start()
 ```
 
@@ -17,13 +17,13 @@ public static void start()
 ### AdRequest
 AdRequest标识一个广告请求，可以通过`AdRequest::Builder`设置广告请求的参数并构建广告请求。
 `AdRequest.Builder`主要接口及参数说明：
-```c#
+```cs
 public static AdRequest build()
 ```
 **使用**：构建AdRequest对象。   
 **返回值**：返回一个全新构建的AdRequest对象。   
 
-```c#
+```cs
 public Builder pub(String pub)
 ```
 **使用**：设置广告请求的pub.   
@@ -32,7 +32,7 @@ public Builder pub(String pub)
 **返回值**：AdRequest::Builder实例对象。    
 
 
-```c#
+```cs
 public Builder testDeviceId(string testDeviceId)
 ```
 **使用**：设置测试用的deviceId.   
@@ -40,7 +40,7 @@ public Builder testDeviceId(string testDeviceId)
 `testDeviceId`： 通常是第三方广告SDK（facebook等）的测试请求参数，一般SDK会从Logcat输出相关testDeviceId的提示信息。   
 **返回值**：AdRequest::Builder实例对象。   
 
-```c#
+```cs
 public Builder withParams(Params param)
 ```
 **使用**：设置广告请求的附加请求参数。该参数由额外的Param builder构建，比如`NativeAdRequestParamBuilder`.   
@@ -51,26 +51,26 @@ public Builder withParams(Params param)
 标识一个广告，可以通过一个AdRequest加载广告内容。虽然在使用中我们会使用它的子类Banner(条幅广告), Interstitial(插屏广告）, NativeAd（原生广告）， 但对外可见的接口只是Ad中的接口，所以这里只介绍Ad中的接口。
 
 主要接口及参数说明：
-```c#
+```cs
 void setListener(AdListener adListener)
 ```
 **使用**：设置广告事件监听器，用来监听广告加载的状态，广告是否被点击或打开等。   
 **参数**：    
 `adListener`： 广告加载监听器。    
 
-```c#
+```cs
 void load(AdRequest adRequest)
 ```
 **使用**：开始加载广告。    
 **参数**：    
 `adRequest`： 广告请求对象，包含着广告请求的参数    
 
-```c#
+```cs
 void stopLoading()
 ```
 **使用**：停止广告加载。已废弃，用户不应当再使用，后续版本将会被移除。   
 
-```c#
+```cs
 void show()
 ```
 **使用**：显示广告，一般需要在广告加载成功之后调用。    
@@ -79,35 +79,35 @@ void show()
 广告事件监听器，监听广告加载的过程和结果，比如广告加载是否成功，广告是否被点击等。
 
 主要接口及参数说明：
-```c#
+```cs
 void onLoaded(Ad ad)
 ```
 **使用**：广告被成功加载。   
 **参数**：    
 `ad`： 被成功加载的广告对象。    
 
-```c#
+```cs
 void onClosed(Ad ad)
 ```
 **使用**：广告被关闭。   
 **参数**：    
 `ad`： 被关闭的广告。     
 
-```c#
+```cs
 void onOpened(Ad ad)
 ```
 **使用**：广告被打开。   
 **参数**：   
 `ad`： 被打开的广告。    
 
-```c#
+```cs
 void onClicked(Ad ad)
 ```
 **使用**：广告被点击。   
 **参数**：    
 `ad`： 被点击的广告。    
 
-```c#
+```cs
 void onError(Ad ad, AdError error)
 ```
 **使用**：广告加载出错。    
@@ -128,21 +128,21 @@ void onError(Ad ad, AdError error)
 ### Banner
 条幅广告。
 主要接口及参数说明（其他接口见.3)：
-```c#
+```cs
 public void setShowRect(Rect rect)
 ```
 **使用**：设置banner的显示区域，   
 **参数**：    
 `rect`： banner的显示区域，坐标以像素为单位。     
 
-```c#
+```cs
 public void setShowPos(int x, int y)
 ```
 **使用**：设置banner的显示区域的起点坐标，区域的宽度和高度由banner本身的大小决定。   
 **参数**：    
 `x`： banner的显示区域的左上角x坐标，坐标以像素为单位。   
 `y`： banner的显示区域的左上角y坐标，坐标以像素为单位。
-```c#
+```cs
 void show()
 ```
 **使用**：显示广告，在广告加载成功之后调用。    
@@ -151,7 +151,7 @@ void show()
 插屏广告。
 
 主要接口及参数说明（其他接口见.3)：
-```c#
+```cs
 void show()
 ```
 **使用**：显示广告，在广告加载成功之后调用。    
@@ -160,32 +160,32 @@ void show()
 原生广告。原生广告成功获取之后会返回给用户，主要包括四个部分：标题，广告详细描述，图标地址和封面大图地址。用户在广告成功加载之后可以通过以下接口获取相关信息。
 
 主要接口及参数说明：（其他接口见.3)：
-```c#
+```cs
 public string getTitle()
 ```
 **使用**：获取原生广告的标题。      
 **返回值**：原生广告的标题。      
 
-```c#
+```cs
 public string getDescription()
 ```
 **使用**：获取原生广告的广告详细描述信息。     
 **返回值**：原生广告的广告详细描述信息。      
 
-```c#
+```cs
 public string getIconUrl()
 ```
 **使用**：获取原生广告图标地址。      
 **返回值**：原生广告图标地址。      
 
 
-```c#
+```cs
 List<Image> getCovers() 
 ```
 **使用**：获取原生广告的封面大图,一般为不同尺寸的多个大图,用户可根据需要选择合适的尺寸使用,同时SDK也提供了工具方法用于根据指定尺寸过滤,见`filterImageBySize`。   
 **返回值**：原生广告的封面大图。   
 
-```c#
+```cs
 Image filterImageBySize(int width, int height) 
 ```
 **使用**： 指定尺寸过滤封面大图,如果有匹配的上的,则返回该大图,否则返回一个无效的`Image` 对象,用户可以通过`isValid`函数判断位图是否有效.

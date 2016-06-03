@@ -1,9 +1,6 @@
 {
   "lang_md_files" : [
     "Getting-Started.md",
-    "Mediation-Guide.md#https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-demo/tutorial-en/Mediation-Guide.md",
-    "Facebook-Mediation-Guide.md#https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-demo/tutorial-en/Facebook-Mediation-Guide.md",
-    "AdMob-Mediation-Guide.md#https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-demo/tutorial-en/AdMob-Mediation-Guide.md",
     "Initialize-SDK.md",
     "Banners.md",
     "Interstitial.md",
