@@ -2,7 +2,7 @@
 
 ---
 
-### SDK版本介绍 / SDK Version Introduction
+### SDK版本介绍
   广告SDK提供多种适配版本以应对Android开发上的不同需求,如果你需要的是通用版本的Android SDK或者Cocos2d版本的SDK,请参考[这里][union-ads-sdk-demo].
 
 更多SDK相关信息，请参考[这里][union-ads-sdk-demo]。
