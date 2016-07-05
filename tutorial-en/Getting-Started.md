@@ -14,26 +14,28 @@ When importing materials, developers can choose not to import some libraries bas
 
 ### Union Ad Integration
   
-Select `unionads-x.x.x.jar` when importing. 
+  Select `unionads-x.x.x.jar` when importing. 
     
 ### Google Ad Integration
    
-Select all aar files beginning with play-services when importing.    
+  Select all aar files beginning with play-services when importing.    
       
 ### Facebook Ad Integration    
  
-1. Select `audience-network-xxx.jar` when importing.          
-2. Add the following sub-tags to the Application tag. 
-```xml
+  1. Select `audience-network-xxx.jar` when importing. 
+         
+  2. Add the following sub-tags to the Application tag. 
+  ```xml
     <activity
       android:name="com.facebook.ads.InterstitialAdActivity"
       android:configChanges="keyboardHidden|orientation|screenSize" />
-```
+  ```
 
 ### Adcolony Video Ad Integration
-1. Select `adcolony-ads-x.x.x.jar` when importing。    
-2. Add the following sub-tags to the Application tag. 
-```xml
+  1. Select `adcolony-ads-x.x.x.jar` when importing。    
+
+  2. Add the following sub-tags to the Application tag. 
+  ```xml
     <activity
         android:name="com.jirbo.adcolony.AdColonyOverlay"
         android:configChanges="keyboardHidden|orientation|screenSize"
@@ -48,23 +50,26 @@ Select all aar files beginning with play-services when importing.
         android:name="com.jirbo.adcolony.AdColonyBrowser"
         android:configChanges="keyboardHidden|orientation|screenSize"
         android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"/>
-```
+  ```
 
 ### Vungle Video Ad Integration
-1. Select follow libraries when importing:
-```
+  1. Select follow libraries when importing:
+
+  ```
     vungle-ads--x.x.x.jar
     nineoldandroid-library--x.x.x.jar
     javax.inject-x.x.x.jar
     dagger-x.x.x.jar
-```
-2. Add the following sub-tags to the Application tag. 
-```xml
+  ```
+
+  2. Add the following sub-tags to the Application tag. 
+
+  ```xml
     <activity
         android:name="com.vungle.publisher.FullScreenAdActivity"
         android:configChanges="keyboardHidden|orientation|screenSize"
         android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
-```
+  ```
 
 ### Unity Video Ad Integration
-Select `unity-ads-x.x.x.aar` when importing。    
+  Select `unity-ads-x.x.x.aar` when importing。    
