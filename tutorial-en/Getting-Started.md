@@ -22,8 +22,7 @@ When importing materials, developers can choose not to import some libraries bas
       
 ### Facebook Ad Integration    
  
-  1. Select `audience-network-xxx.jar` when importing. 
-         
+  1. Select `audience-network-xxx.jar` when importing.   
   2. Add the following sub-tags to the Application tag. 
   ```xml
     <activity
@@ -32,8 +31,8 @@ When importing materials, developers can choose not to import some libraries bas
   ```
 
 ### Adcolony Video Ad Integration
-  1. Select `adcolony-ads-x.x.x.jar` when importing。    
 
+  1. Select `adcolony-ads-x.x.x.jar` when importing。    
   2. Add the following sub-tags to the Application tag. 
   ```xml
     <activity
@@ -53,6 +52,7 @@ When importing materials, developers can choose not to import some libraries bas
   ```
 
 ### Vungle Video Ad Integration
+
   1. Select follow libraries when importing:
 
   ```
@@ -61,7 +61,6 @@ When importing materials, developers can choose not to import some libraries bas
     javax.inject-x.x.x.jar
     dagger-x.x.x.jar
   ```
-
   2. Add the following sub-tags to the Application tag. 
 
   ```xml
