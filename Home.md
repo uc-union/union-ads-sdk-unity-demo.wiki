@@ -25,12 +25,12 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 
 2. **General version**
 
-    For generic Android apps embedding, more detials for [union-ads-sdk-demo][union-ads-sdk-demo-link]
+    For generic Android apps embedding, more detials for [union-ads-sdk-demo][union-ads-sdk-demo-link].
 .
 
 3. **Cocos2D verion**
 
-    For Android games which based on Cocos2D, more detials for [union-ads-sdk-cocos-demo][union-ads-sdk-cocos-demo-link]
+    For Android games which based on Cocos2D, more detials for [union-ads-sdk-cocos-demo][union-ads-sdk-cocos-demo-link].
 
 
 ### 教程
@@ -54,11 +54,11 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 
 2. **通用版本**
 
-    为一般Android程序设计植入使用，详情请见 [union-ads-sdk-demo][union-ads-sdk-demo-link]
+    为一般Android程序设计植入使用，详情请见 [union-ads-sdk-demo][union-ads-sdk-demo-link].
 
 3. **Cocos2D适配版本**
 
-    为基于Cocos2D开发的Android游戏程序设计植入使用，详情请见 [union-ads-sdk-cocos-demo][union-ads-sdk-cocos-demo-link]
+    为基于Cocos2D开发的Android游戏程序设计植入使用，详情请见 [union-ads-sdk-cocos-demo][union-ads-sdk-cocos-demo-link].
 
 
 
