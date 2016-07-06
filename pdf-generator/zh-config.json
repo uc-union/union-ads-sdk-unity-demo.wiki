@@ -5,11 +5,11 @@
     "横幅广告.md",
     "插屏广告.md",
     "原生广告.md",
-    "常见问题.md#https://raw.githubusercontent.com/wiki/uc-union/union-ads-sdk-demo/tutorial-zh/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98.md"
+    "常见问题.md"
   ],
   "next_step":"后续步骤",
   "api_reference_title":"API 说明",
-  "api_reference":"../2.3/API说明-2.3.md",
+  "api_reference":"../2.3/API--_---说明.md",
   "output_file":"Union广告SDK接入指南.pdf",
   "md_dir":"../tutorial-zh"
 }
